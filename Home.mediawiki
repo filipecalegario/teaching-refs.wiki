@@ -1,7 +1,7 @@
 =Ferramentas e Plataformas=
 
 * [https://colab.research.google.com Google Colab]
-[[Turtle in Python]]
+* [[Turtle in Python]]
 
 ==Jupyter==
 
