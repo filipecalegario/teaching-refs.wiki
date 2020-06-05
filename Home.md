@@ -2,6 +2,7 @@
 
 * [https://colab.research.google.com Google Colab]
 * [[Turtle in Python]]
+* [https://www.kialo.com/ Kialo: para mapear discussões]
 
 ==Jupyter==
 
